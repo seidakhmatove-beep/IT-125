@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Конвертер валют Genshin Impact — LOGO</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/currency-converter.css">
+  <script src="js/currency-converter.js" defer></script>
+</head>
+<body>
+  <header class="container page-header">
+    <a class="logo" href="index.html" aria-label="LOGO — главная">LOGO</a>
+    <nav aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="games.html">Игры</a>
+      <a class="selected" href="currency-converter.html" aria-current="page">Конвертер валют</a>
+      <a href="subscriptions.html">Подписка</a>
+      <a href="devices.html">Устройства</a>
+      <a href="support.html">Поддержка</a>
+      <a class="page-cta" href="login.html">Войти</a>
+    </nav>
+  </header>
+  <main class="container currency-page">
+    <section class="page-hero">
+      <span class="eyebrow">ИГРОВЫЕ ВАЛЮТЫ</span>
+      <h1>Конвертер валют<br><em>Genshin Impact</em></h1>
+      <p>Выберите валюты и укажите количество, чтобы выполнить пересчёт по учебным условным курсам.</p>
+    </section>
+
+    <section class="currency-panel" aria-labelledby="converter-title">
+      <h2 id="converter-title">Перевести валюту</h2>
+      <label for="currency-amount">Количество</label>
+      <input id="currency-amount" type="number" min="0.0001" step="any" value="1" inputmode="decimal">
+      <div class="currency-selects">
+        <label>Из валюты
+          <select id="currency-from" aria-label="Исходная валюта"></select>
+        </label>
+        <span class="currency-arrow" aria-hidden="true">→</span>
+        <label>В валюту
+          <select id="currency-to" aria-label="Целевая валюта"></select>
+        </label>
+      </div>
+      <button class="action" id="convert-currency" type="button">Конвертировать</button>
+      <p class="currency-message" id="currency-message" aria-live="polite">Загрузка валют…</p>
+      <output class="currency-result" id="currency-result" aria-live="polite">—</output>
+      <p class="currency-note">Курсы в этом примере условные и нужны только для демонстрации работы конвертера.</p>
+    </section>
+    <p class="currency-back"><a href="games.html">← Вернуться к каталогу игр</a></p>
+  </main>
+  <footer class="container page-footer"><span>LOGO · Играй где угодно</span></footer>
+</body>
+</html>

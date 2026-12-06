@@ -1,0 +1,7 @@
+[
+  {"id":"mora","name":"Мора","symbol":"Мора","rate":1},
+  {"id":"primogem","name":"Камни Истока","symbol":"Камней Истока","rate":1000},
+  {"id":"genesis-crystal","name":"Кристаллы Сотворения","symbol":"Кристаллов Сотворения","rate":1000},
+  {"id":"stardust","name":"Звёздная пыль","symbol":"Звёздной пыли","rate":20},
+  {"id":"starglitter","name":"Звёздный блеск","symbol":"Звёздного блеска","rate":100}
+]

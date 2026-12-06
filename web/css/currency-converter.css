@@ -1,0 +1,107 @@
+.currency-page {
+  padding-bottom: 70px;
+}
+
+.currency-page .page-hero {
+  padding-bottom: 36px;
+}
+
+.currency-panel {
+  width: min(100%, 620px);
+  padding: clamp(22px, 5vw, 38px);
+  border: 1px solid #704117;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #1b1510, #100d0b);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, .35);
+}
+
+.currency-panel h2 {
+  margin-bottom: 22px;
+  font-size: 25px;
+}
+
+.currency-panel label {
+  display: grid;
+  gap: 8px;
+  color: #c1b7ae;
+}
+
+.currency-panel input,
+.currency-panel select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid #554337;
+  border-radius: 6px;
+  background: #0e0c0a;
+  color: #f5f1ed;
+  font: inherit;
+}
+
+.currency-panel input:focus,
+.currency-panel select:focus {
+  outline: 2px solid #f9952c;
+  outline-offset: 2px;
+}
+
+.currency-selects {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: 14px;
+  margin: 18px 0 22px;
+}
+
+.currency-arrow {
+  padding-bottom: 12px;
+  color: #f9952c;
+  font-size: 22px;
+}
+
+.currency-panel .action {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.currency-panel .action:disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+.currency-message {
+  margin-top: 22px;
+  color: #c1b7ae;
+}
+
+.currency-result {
+  display: block;
+  margin-top: 6px;
+  color: #ff9a2f;
+  font-size: clamp(24px, 5vw, 34px);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.currency-note,
+.currency-back {
+  margin-top: 20px;
+  color: #a9a099;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.currency-back a {
+  color: #f9952c;
+}
+
+@media (max-width: 560px) {
+  .currency-selects {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .currency-arrow {
+    display: none;
+  }
+}
