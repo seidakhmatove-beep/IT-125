@@ -44,13 +44,15 @@ header .logo {
 
 header nav {
     float:right;
-    width: 50%;
+    width: 68%;
 }
 
 header nav ul {
     list-style: none;
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 18px 22px;
     z-index: 2;
     position: relative;
     align-items: center; 
@@ -133,6 +135,18 @@ header nav ul li.btn a:hover {
 .hero--info .btn:hover {
     cursor: pointer;
     transform: scale(1.1);
+}
+
+.hero--info .btn-secondary {
+    display: inline-block;
+    margin-left: 12px;
+    color: #ffb15c;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.hero--info .btn-secondary:hover {
+    color: #ffffff;
 }
 
 .hero img {
@@ -718,6 +732,7 @@ footer {
     .hero--info { width: 100%; }
     .features .info .block { width: 45%; }
     header nav { width: 100%; float: none; margin-top: 20px;}
+    header nav ul { justify-content: flex-start; }
     
 }
 
@@ -847,7 +862,8 @@ footer {
 
 .games .block {
     position: relative; 
-    overflow: hidden;   
+    overflow: hidden;
+}
 
 .games .block::after {
     content: "Играть!"; 
@@ -870,5 +886,4 @@ footer {
 
 .games .block:hover::after {
     opacity: 1; 
-}
 }
